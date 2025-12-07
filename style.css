@@ -1,0 +1,144 @@
+.body {
+    overflow-x: hidden;
+}
+
+:root {
+    --frame-size: 350px; /* حجم الصورة الافتراضي */
+}
+
+/* مركز الصورة */
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+
+/* البرواز الدائري */
+.avatar-frame {
+    width: var(--frame-size);
+    height: var(--frame-size);
+    border-radius: 50%;
+    overflow: hidden;
+    display: block;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    border: 6px solid #fff;
+    background: #ddd;
+}
+
+/* الصورة داخل البرواز */
+.avatar-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* النص */
+.nam h1 {
+    text-align: center;
+    font-size: 55px;
+    margin-top: 20px;
+}
+
+.nam p {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+/* أزرار التواصل */
+.social-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 260px;
+    padding: 15px 0;
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    border-radius: 15px;
+    transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(255,255,255,0.2);
+}
+
+/* ألوان */
+.whatsapp { background-color: #25D366; }
+.instagram { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+.facebook { background-color: #1877F2; }
+.tiktok { background-color: #000; color: #fff; border: 2px solid #fff; }
+
+.btn i {
+    font-size: 26px;
+}
+
+/* =====================================================
+   🔥 الريسبونسيف لكل الشاشات
+   ===================================================== */
+
+/* 📱 الموبايل الصغير */
+@media (max-width: 480px) {
+    :root { --frame-size: 230px; }
+
+    .nam h1 { font-size: 34px; }
+    .nam p { font-size: 22px; }
+
+    .btn {
+        width: 220px;
+        font-size: 18px;
+        padding: 12px 0;
+    }
+
+    .btn i { font-size: 20px; }
+}
+
+/* 📱 الموبايل الكبير */
+@media (max-width: 768px) {
+    :root { --frame-size: 280px; }
+
+    .nam h1 { font-size: 42px; }
+    .nam p { font-size: 26px; }
+
+    .btn {
+        width: 240px;
+        font-size: 20px;
+    }
+}
+
+/* 💻 اللابتوب */
+@media (min-width: 1024px) {
+    :root { --frame-size: 420px; }
+
+    .nam h1 { font-size: 65px; }
+    .nam p { font-size: 40px; }
+
+    .btn {
+        width: 300px;
+        font-size: 24px;
+    }
+}
+
+/* 🖥️ الشاشات الكبيرة والتلفزيون */
+@media (min-width: 1400px) {
+    :root { --frame-size: 500px; }
+
+    .nam h1 { font-size: 80px; }
+    .nam p { font-size: 50px; }
+
+    .btn {
+        width: 330px;
+        font-size: 26px;
+    }
+}
